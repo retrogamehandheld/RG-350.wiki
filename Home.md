@@ -10,6 +10,8 @@ Many have compared the RG350 as a spiritual successor to the GCW Zero which was 
 OpenDingux Firmware
 The RG350 runs the OpenDingux operating system and if you are looking for a retro gaming console with built in games then look no further. It includes PlayStation 1, NeoGeo Pocket, Gameboy Advance, Gameboy, Gameboy Color, Super Nintendo, NES, Megadrive/Genesis, Master System, Game Gear, MSX, PC Engine, WonderSwan and Poke Mini. Arcade systems including Capcom Play System 1 & 2 and NeoGeo are also supported.
 
+You can get the latest Firmware update [here](https://github.com/retrogamehandheld/rg350/wiki/Software-Updates)
+
 Battery for days
 A Li-polymer 2500 mAh rechargeable battery lasting up to 6 hours is included which should be plenty of time for a few rounds of Street Fighter II on the way to work, with plenty left over for the commute home.
 
