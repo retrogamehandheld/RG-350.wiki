@@ -7,7 +7,7 @@ Here you will find information about the RG-350, including where to buy, FAQs, e
 ![3 Colors](https://media.discordapp.net/attachments/583263627834818562/632517198631403550/20191012_105650.jpg?width=143&height=301)
 
 # **Specifications**<br>
-**Screen** : 3.5 Inch IPS screen 320 x 240
+**Screen** : 3.5 Inch IPS screen 320 x 240<br>
 **CPU** : JZ4770 1.0 GHz MIPS<br>
 **RAM** : 512M DDR2<br>
 **Internal SD card** : 16GB<br>
