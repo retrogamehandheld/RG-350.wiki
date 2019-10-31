@@ -8,7 +8,7 @@ This page is a guide on how to connect your RG-350 to a Windows PC and what you 
 
 4. Connect your device via USB cable to your PC. Use the USB2 port on the RG-350 (on the right when facing it). Open your client of choice and configure it to connect to 10.1.1.2, username root, password leave blank. If you're a beginner, stick with using SFTP, advanced users can also open an SSH console and type Linux shell commands. FTP and Telnet are also listed, but SFTP and SSH work better respectively anyway, so I don't see much point to them. 
 
-5. When connected via SFTP, most directories will be read-only. This is normal, and is part of what makes OpenDingux relatively save to mess with. I would like to point out a number of directories people will want to access though:
+5. When connected via SFTP, most directories will be read-only. This is normal, and is part of what makes OpenDingux relatively safe to mess with. I would like to point out a number of directories people will want to access though:
 
 * **/var/log** - this contains the "messages" file, which is a system log comparable to Windows Event Viewer. Handy for debugging and troubleshooting. 
 * **/proc** - This contains a list of running processes, and if you're interested, a text file called "cpuinfo" which contains just what it says it does. 
