@@ -3,7 +3,7 @@
 
 **## # RG-350_v1.5_BASE 23/10/19 Firmware (STABLE RELEASE)**
 
-[https://drive.google.com/file/d/1Ae4ifght9KLp18v8uPCFFkLJJ85TlK8I/view?usp=sharing](Download)
+[https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/RG-350_BASE_v1.5_231019.img.7z](Download)
 
 ****Installation ****<br>
 PLEASE MAKE A BACKUP FIRST BEFORE YOU FLASH THIS<br>
@@ -28,22 +28,12 @@ PLEASE MAKE A BACKUP FIRST BEFORE YOU FLASH THIS<br>
 *New app glutexo edit txt files<br>
 *New app ffplay video player<br>
 *New app gmu mp3 player<br><br>
+
+OPK Software repository: https://rs97.bitgala.xyz/RG-350/localpack/
+
 **KEY**<br><br>
 *apps= aplications copy to /media/data/apps<br>
 *emulators= tested emulators copy to  /media/data/apps<br>
 *games= games that require no additional data copy to /media/data/apps<br>
 *ports= ports that require additional data in folders copy to /media/data/apps<br>
 
-required data files and locations for ports see below (note locations local or .local) Downloads here <br>https://rs97.bitgala.xyz/RG-350/localpack/<br>
-
-*bermudasyndrome.opk copy data to (local/home/.bermudasyndrome)<br>
-*cannonball.opk copy files to (local/home/.cannonball/roms)<br>
-*devilutionx-rg350.opk copy diabdat.mpq to (.local/share/diasurgical/devilution/diabdat.mpq)<br>
-*ecwolf.opk copy data file to (local/home/.ecwolf)<br>
-*eduke32.opk copy duke3d.grp to local/home/.eduke32<br>
-*hexen2.opk copy data1 to (local/home/.hexen2/data1)<br>
-*Quake-1.0-GCWZero-gles1.opk copy id1 to (.local/home/data/Quake/id1)<br>
-*REminiscence.opk copy data to (local/home/.REminiscence/data)<br>
-*shadow-warior.opk copy sw.grp to (local/home/.jfsw)<br>
-*Quake 3 Arena.opk pak files for Quake3 live under /usr/local/home/.q3a/baseq3/<br>
-*SDL Quake 2.opk IF YOU HAVE PLAYED QUAKE2 BEFORE YOU NEED TO DELETE .quake2/baseq2/config.cfg To add the full version <br>Quake2-1.1-GCWZero-gles1.opk copy baseq2 to (.local/home/data/Quake2/baseq2) MUST BE LOWER CASE<br>
