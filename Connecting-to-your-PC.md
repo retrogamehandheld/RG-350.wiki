@@ -1,0 +1,1 @@
+This page is a guide on how to connect your RG-350 to a Windows PC and what you may be able to do with such a connection. 
