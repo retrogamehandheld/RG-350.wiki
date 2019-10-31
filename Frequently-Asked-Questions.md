@@ -1,12 +1,3 @@
-**Main Controls**<br>
-Sharpness adjustment : power + Up / Down<br>
-Force joystick mode : power + B<br>
-Brightness adjustment : power volume touch<br>
-Change hardware scaling : power + A<br>
-Take screenshot : power + X<br>
-Force return to gmenu2x/reload gmenu2x : power + Select<br>
-Reset : power + Start ( or reset button)<br>
-
 **My SD card doesnt work!**<br>
 Most MicroSD cards are formatted as exFAT by default, but OpenDingux on the RG-350 only supports the FAT32 and EXT file systems. A Windows utility for formatting an SD card as FAT32 can be found here: http://www.ridgecrop.demon.co.uk/guiformat.htm
 
