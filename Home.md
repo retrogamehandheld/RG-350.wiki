@@ -1,3 +1,6 @@
+# **Abernic RG-350**<br>
+![](https://p.globalsources.com/IMAGES/PDT/B0968061927/3.5-IPS-screen-game-console.jpg)
+
 # **Specifications**<br>
 **Screen** : 3.5 Inch IPS screen 320 x 240<br>
 **CPU** : JZ4770 1.0 GHz MIPS<br>
