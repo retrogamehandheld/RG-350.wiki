@@ -12,8 +12,8 @@ OpenDingux has a package "management" system that's both simple and complex. All
 
 **How do I manually install software?**<br>
 There are several software packages that already work and were never packeged as OPK files. However, installing them, while not as simple as installing an OPK file, isn't TOO difficult.<br>
-1. Copy the folder containing your installation to /media/data/local/share
+1. Copy the folder containing your installation to /media/data/local/share (SFTP is suggested for this procedure, see the [Connecting to your PC](https://github.com/retrogamehandheld/RG-350/wiki/Connecting-to-your-PC) Wiki page) 
 2. Go into the folder using your SFTP (or SSH) client and set the file to be executable by anyone (usually by adjusting properties, permissions, or the "chmod" command).
-3. On the G-350, go to the tab where you want to add your new app, and hit "Select" and choose "Add link in application."
+3. On the RG-350, go to the tab where you want to add your new app, hit "Select" and choose "Add link to application."
 4. Browse to your new folder and select your new executable (it won't appear here until you've marked it executable as in Step 2). 
 5. There is no 5. You're done! 
