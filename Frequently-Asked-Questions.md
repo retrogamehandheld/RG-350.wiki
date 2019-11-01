@@ -9,3 +9,11 @@ Then head on over to [this Wiki page](https://github.com/retrogamehandheld/RG-35
 
 **How do I install these OPK files?**<br>
 OpenDingux has a package "management" system that's both simple and complex. All "installed" OPKs are stored in /media/data/apps on the device. To install an OPK, simply move it to this folder. To uninstall, delete it or move it out of this folder (I'd suggest moving it somewhere else in case you want to reinstall it again later). Unfortunately there's no way at this time to select an OPK file and have it automatically moved to the apps folder, but it's easy enough to copy off of the SD card to /media/data/apps.
+
+**How do a manually install software?**<br>
+There are several software packages that already work and were never packeged as OPK files. However, installing them, while not as simple as installing an OPK file, isn't TOO difficult.<br>
+1. Copy the folder containing your installation to /media/data/local/share
+2. Go into the folder using your SFTP (or SSH) client and set the file to be executable by anyone (usually by adjusting properties, permissions, or the "chmod" command).
+3. On the G-350, go to the tab where you want to add your new app, and hit "Select" and choose "Add link in application."
+4. Browse to your new folder and select your new executable (it won't appear here until you've marked it executable as in Step 2). 
+5. There is no 5. You're done! 
