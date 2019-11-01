@@ -59,4 +59,4 @@ https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/RG-350_BASE_v1.5_231019.img.7z
 * REminiscence.opk copy data to (local/home/.REminiscence/data)
 * shadow-warior.opk copy sw.grp to (local/home/.jfsw)
 * Quake 3 Arena.opk pak files for Quake3 live under /usr/local/home/.q3a/baseq3/
-* SDL Quake 2.opk IF YOU HAVE PLAYED QUAKE2 BEFORE YOU NEED TO DELETE .quake2/baseq2/config.cfg To add the full version Quake2-1.1-GCWZero-gles1.opk copy baseq2 to (.local/home/data/Quake2/baseq2) MUST BE LOWER CASE
+* SDL Quake 2.opk **IF YOU HAVE PLAYED QUAKE2 BEFORE YOU NEED TO DELETE** .quake2/baseq2/config.cfg To add the full version Quake2-1.1-GCWZero-gles1.opk copy baseq2 to (.local/home/data/Quake2/baseq2) MUST BE LOWER CASE
