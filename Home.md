@@ -10,7 +10,7 @@
 **Battery** : Li-polymer 2500mAh battery<br>
 **OS**: OpenDingux
 
-<br>
+
 
 # **Hotkeys**
 
