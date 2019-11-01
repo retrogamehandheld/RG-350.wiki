@@ -1,0 +1,1 @@
+A Docker image is available to create a develpment/build environment for OpenDingux. it's located at https://github.com/podulator/OpenDinguxBuilder
