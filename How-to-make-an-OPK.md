@@ -1,0 +1,1 @@
+This ppage will cover how to take an existing binary folder with a working app, and convert it into an OPK file for OpenDingux
