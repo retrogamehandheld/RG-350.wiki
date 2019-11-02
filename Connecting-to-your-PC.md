@@ -16,7 +16,7 @@ This page is a guide on how to connect your RG-350 to a Windows PC and what you 
 |**/var/log** | this contains the "messages" file, which is a system log comparable to Windows Event Viewer. Handy for debugging and troubleshooting. |
 |**/proc** | This contains a list of running processes, and if you're interested, a text file called "cpuinfo" which contains just what it says it does|
 | **/media** | this will contain three very important subdirectories, and is the only tree you will typically be able to write to|
-| **/media/SDCARD** | This will be named whatever your SD card is named (rather than "SDCARD", and will be where all of the files in your external SD card are located. |
+| **/media/SDCARD** | This will be named whatever your SD card is named (rather than "SDCARD"), and will be where all of the files in your external SD card are located. |
 | **/media/home** | this is actually a shortcut to /media/data/local/home, but that's fine. This is where all of your configuration directories are stored for each emulator, as well as saves. |
 | **/media/data/apps** | This is similar to an "Add/Remove Programs" area. To install OPK files, you put them here. To remove them, you take them out of here and put them somewhere else (I generally set aside a directory on my SD card for uninstalled OPKs).|
 
