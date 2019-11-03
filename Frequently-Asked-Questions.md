@@ -1,6 +1,9 @@
 **My SD card doesnt work!**<br>
 Most MicroSD cards are formatted as exFAT by default, but OpenDingux on the RG-350 only supports the FAT32 and EXT file systems. A Windows utility for formatting an SD card as FAT32 can be found here: http://www.ridgecrop.demon.co.uk/guiformat.htm
 
+**Can I install IPKs on my RG-350?**<br>
+No. An IPK is a package format used by the RetroFW operating system, which is used on other devices such as the LDK and RG-300. The RG-350's OpenDingux operating system doesn't know what to do with IPK files, and instead uses the OPK package format for software. 
+
 **I plugged my RG-350 into my PC and nothing happened?**<br>
 The RG-350 doesn't use Mass Storage mode when connected to a PC. There's a method to connect over USB but the simplest method for transferring files is to just use a MicroSD card.
 
