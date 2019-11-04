@@ -1,3 +1,5 @@
+See [this video by Taki](https://www.youtube.com/watch?v=T0KrEOCp8gE) for a visual guide to updating firmware and software.
+
 # RG-350_v1.5_BASE 231019 Firmware (STABLE RELEASE)
 
 < Welcome to OpenDingux ! >
