@@ -1,6 +1,6 @@
 WIP WIP WIP WIP WIP
 
-This ppage will cover how to take an existing binary folder with a working app, and convert it into an OPK file for OpenDingux
+This ppage will cover how to take an existing binary folder with a working app, and convert it into an OPK file for OpenDingux. There is an existing app to make things simpler, located at https://github.com/Harteex/OpenPackageCreator/releases, and wiull be especially useful for Windows users. For Linux users and more technical folks, some more detailed information is below. 
 
 **The following tools are used:**<br>
 unsquashfs file.opk - to extract an opk (or just simply mount it)<br>
