@@ -1,6 +1,8 @@
 See [this video by Taki](https://www.youtube.com/watch?v=T0KrEOCp8gE) for a visual guide to updating firmware and software.
 
-# RG-350_v1.5_BASE 231019 Firmware (STABLE RELEASE)
+The latest flash-firmware release is 1.5. In addition, there is a supplemental OPK release containing further patches. 
+
+# RG-350 v1.5_BASE 10-23-2019 Firmware (STABLE RELEASE) - First Step
 
 < Welcome to OpenDingux ! >
  -------------------------
@@ -23,24 +25,20 @@ https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/RG-350_BASE_v1.5_231019.img.7z
 2. Flash using your fav app system32 or etcher 
 3. Then finally extend the ext4 partition with diskgenius or any other partition tool and your be good to go.
 
-## Changelog v1.5_BASE 23/10/19
-* New stable updates
-* Linkdev (joystick drive) joins L2, R2, L3, R3
-* Join hardware BGR switch
-* Hardware stretching to bicubic algorithm
-* Join the midi driver
-* [!] Power + L1 switches to forced rocker mode, this mode is still in the trial phase, deadzone has not been completed, may not be very good
-* Fixed SUSPEND regression (JBDoge comment)
-* Replaced new fba with 180 rotation to play vertical games properly thanks to wanguangming..
-* New picodrive v1.93 replaced fixes by tony-Jih
-* New psx emulator pcsx4all_sauce_20191022 version.
-* New emulator scummvm added.
-* New emulator Vice c64 
-* New app glutexo edit txt files
-* New app ffplay video player
-* New app gmu mp3 player
+## Changelog v1.5_BASE 23/10/19 
+See https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/changelogv1.5_BASE.txt
 
-## KEY
+# RG-350 Update 10-27-2019-2 incremental update (STABLE RELEASE) - Second Step
+
+Download here: https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/OPK%20Updates/rg350-update-2019-10-27-2.opk
+
+# Installation
+1. Copy the OPK to the "apps" directory in the root of your SD card. If the folder does not exist, create it.
+2. After inserting the card into your device and starting, an "OS Update" Icon will appear on youe Applications Tab. Open it.
+3. Use the "Start" button to select "Ok" as needed to proceed with the update.
+4. System will reboot. After this point the updater OPK can be deleted. 
+
+## Reference Key for [Bitgala](https://rs97.bitgala.xyz/RG-350/localpack/) repository
 * apps= aplications copy to /media/data/apps
 * emulators= tested emulators copy to  /media/data/apps
 * games= games that require no additional data copy to /media/data/apps
@@ -48,8 +46,6 @@ https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/RG-350_BASE_v1.5_231019.img.7z
 
 
 ## Required data files and locations for ports see below (note locations local or .local)
-
-**Downloads here https://rs97.bitgala.xyz/RG-350/localpack/**
 
 * bermudasyndrome.opk copy data to (local/home/.bermudasyndrome)
 * cannonball.opk copy files to (local/home/.cannonball/roms)
