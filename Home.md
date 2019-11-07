@@ -8,6 +8,7 @@
 **Internal SD card** : 16GB - _Requires unscrewing back cover to access_<br>
 **External SD card** : Support up to 128GB<br>
 **Battery** : Li-polymer 2500mAh battery<br>
+**Charging Port** : USB-C<br>
 **OS**: OpenDingux
 
 
