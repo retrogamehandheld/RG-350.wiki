@@ -1,4 +1,4 @@
-# **Abernic RG-350**<br>
+# **Anbernic RG-350**<br>
 ![](https://p.globalsources.com/IMAGES/PDT/B0968061927/3.5-IPS-screen-game-console.jpg)
 
 # **Specifications**<br>
