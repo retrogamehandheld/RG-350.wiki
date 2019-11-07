@@ -1,6 +1,6 @@
-WIP WIP WIP WIP WIP
+# *************WORK IN PROGRESS*************
 
-This ppage will cover how to take an existing binary folder with a working app, and convert it into an OPK file for OpenDingux. There is an existing app to make things simpler, located at https://github.com/Harteex/OpenPackageCreator/releases, and wiull be especially useful for Windows users. For Linux users and more technical folks, some more detailed information is below. 
+This page will cover how to take an existing binary folder with a working app, and convert it into an OPK file for OpenDingux. There is an existing app to make things simpler, located at https://github.com/Harteex/OpenPackageCreator/releases, and will be especially useful for Windows users. For Linux users and more technical folks, some more detailed information is below. 
 
 **The following tools are used:**<br>
 unsquashfs file.opk - to extract an opk (or just simply mount it)<br>
@@ -9,7 +9,7 @@ mksquashfs directory file.opk - to create an opk with the contents from director
 
 **The meta-data files:**<br>
 One or more meta-data files per platform, generally named default.xxx.desktop, where xxx is the platform.<br>
-e.g.: default.gcw0.desktop, default.a320.desktop<br>
+e.g.: default.gcw0.desktop, default.a320.desktop
 
 The platform name can be "all": in this case, the meta-data will correspond to all platforms. It is useful when packing scripts (shell/python...), or when the executable is built into the root filesystem.<br>
 e.g.: default.all.desktop
