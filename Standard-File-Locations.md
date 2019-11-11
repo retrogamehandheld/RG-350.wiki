@@ -9,3 +9,4 @@
 | cannonball    |       |  internal sd: ~/.cannonball/roms |
 | regba         |Internal sd ~/.gpsp/gba_bios.bin :|     |
 | SDLQuake2     |       | Internal sd: ~/.quake2/baseq2/ |
+| gmenu2x       |       | /media/data/local/home/.gmenu2x/ |
