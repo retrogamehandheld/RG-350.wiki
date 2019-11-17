@@ -1,5 +1,5 @@
 **How do I report issues?**<br>
-Hardware issues would be the responsibility of Anbernic, though a lot of help is available in the Retro Game Handhelds Discord.  Software for the OpenDingux operating systemn and its applications are supported by dozens of individual developers working in a volunteer capacity, each with their own development resources, websites, and GitHubs, but the Retro Game Handhelds Discord has set up a central issue-reporting Github for convenience's sake: https://github.com/retrogamehandheld/RG-350/issues
+Hardware issues would be the responsibility of Anbernic, though a lot of help is available in the Retro Game Handhelds Discord's various RG-350 channels.  Software for the OpenDingux operating systemn and its applications are supported by dozens of individual developers working in a volunteer capacity, each with their own development resources, websites, and GitHubs, but the Retro Game Handhelds Discord has set up a central issue-reporting Github for convenience's sake: https://github.com/retrogamehandheld/RG-350/issues
 
 **My SD card doesnt work!**<br>
 Most MicroSD cards are formatted as exFAT by default, but OpenDingux on the RG-350 only supports the FAT32 and EXT file systems. A Windows utility for formatting an SD card as FAT32 can be found here: http://www.ridgecrop.demon.co.uk/guiformat.htm
