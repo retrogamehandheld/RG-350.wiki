@@ -1,5 +1,5 @@
 **Official.**
-* [Ambernic Store](https://www.aliexpress.com/store/3850034) (Aliexpress)
+* [Anbernic Store](https://www.aliexpress.com/store/3850034) (Aliexpress)
 
 **3rd party retailers.**
 * [Amazon US (PRIME shipping)](https://www.amazon.com/dp/B07YKNMHMZ)
