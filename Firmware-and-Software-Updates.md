@@ -19,8 +19,8 @@ The latest flash-firmware release (installed by opening the device up) is 1.7.1 
 4. The 1.7 firmware automatically extends the partition on first boot. 
 
 ## See Changelogs below:
-[1.7 BASE Changelog](https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/changelogv1.7_BASE.txt)
-[1.5 BASE Changelog](https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/changelogv1.5_BASE.txt) 
+[1.7 BASE Changelog](https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/changelogv1.7_BASE.txt)<br>
+[1.5 BASE Changelog](https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/changelogv1.5_BASE.txt)<br>
 
 
 The latest OPK release is 1.5.1  dated 10-27-2019. There is no 1.7.1 version as of yet, due to errors with the resize operation.
