@@ -2,24 +2,28 @@ See [this video by Taki](https://www.youtube.com/watch?v=T0KrEOCp8gE) for a visu
 
 There are two methods for installing custom firmware, the flash method and the OPK method. The OPK method avoids having to open the device, but it's wise to replace the (rather cheap and unreliable) SD card that comes with the device, so the first update should use the flash method. 
 
-The latest flash-firmware release (installed by opening the device up) is 1.5 dated 10-23-2019. The latest OPK release is dated 10-27-2019 and I will refer to it as 1.5.1. 
+The latest flash-firmware release (installed by opening the device up) is 1.7.1 dated 11-17-2019. 1.5 is also available, dated 10-23-2019. 
+
+# RG-350 v1.7.1_BASE 11-17-2019 Firmware (STABLE RELEASE)
+### [Download Here](https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/RG-350_BASE_v1.7_171119.7z)
 
 # RG-350 v1.5_BASE 10-23-2019 Firmware (STABLE RELEASE)
-### Download here: 
-https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/RG-350_BASE_v1.5_231019.img.7z
-
-### Mirror here:  
-https://drive.google.com/file/d/1Ae4ifght9KLp18v8uPCFFkLJJ85TlK8I/view?usp=sharing
+### [Download Here](https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/RG-350_BASE_v1.5_231019.img.7z)
 
 # Installation 
 **PLEASE MAKE A BACKUP FIRST BEFORE YOU FLASH THIS**
 
 1. Remove the internal sd card make sure you completely wipe it inc all the partitions 
 2. Flash using your fav app system32 or etcher 
-3. Then finally extend the ext4 partition with diskgenius or any other partition tool and your be good to go.
+3. (1.5 only) Then finally extend the ext4 partition with diskgenius or any other partition tool and your be good to go.
+4. The 1.7 firmware automatically extends the partition on first boot. 
 
-## Changelog v1.5_BASE 23/10/19 
-See https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/changelogv1.5_BASE.txt
+## See Changelogs below:
+[1.7 BASE Changelog](https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/changelogv1.7_BASE.txt)
+[1.5 BASE Changelog](https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/changelogv1.5_BASE.txt) 
+
+
+The latest OPK release is 1.5.1  dated 10-27-2019. There is no 1.7.1 version as of yet, due to errors with the resize operation.
 
 # RG-350 Update (1.5.1) 10-27-2019-2  (STABLE RELEASE)
 
