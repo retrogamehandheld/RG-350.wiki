@@ -2,9 +2,9 @@ See [this video by Taki](https://www.youtube.com/watch?v=T0KrEOCp8gE) for a visu
 
 There are two methods for installing custom firmware, the flash method and the OPK method. The OPK method avoids having to open the device, but it's wise to replace the (rather cheap and unreliable) SD card that comes with the device, so the first update should use the flash method. 
 
-The latest flash-firmware release (installed by opening the device up) is 1.7.1 dated 11-17-2019. 1.5 is also available, dated 10-23-2019. 
+The latest flash-firmware release (installed by opening the device up) is 1.7.1 dated 11-17-2019. 1.5 is also available, dated 10-23-2019, as numeruous users are still reporting slowdowns with 1.7.1.
 
-## RG-350 v1.7.1_BASE 11-17-2019 Firmware (STABLE RELEASE)
+## RG-350 v1.7.1_BASE 11-17-2019 Firmware (TESTING RELEASE)
 ### [Download Here](https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/RG-350_BASE_v1.7_171119.7z)
 
 ## RG-350 v1.5_BASE 10-23-2019 Firmware (STABLE RELEASE)
