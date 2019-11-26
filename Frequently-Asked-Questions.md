@@ -1,4 +1,4 @@
-**What's the difference between this and the PcoketGo2?**
+**What's the difference between this and the PocketGo2?**<br>
 The RG-350 has two clickable analog sticks, but has the D-pad placed in a lower position than the PocketGo2, which is less comfortable for some. The PocketGo2 device only has one analog control, and it's a non-clickable slider rather than a stick, but that makes for a thinner, more pocketable profile. It also provides access to the "internal" SD card without disassembly. All of these items are matters of opinion rather than clear advantages. 
 
 **How do I report issues?**<br>
