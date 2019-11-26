@@ -1,6 +1,7 @@
-##Reddit<br>
+## Reddit<br>
 https://www.reddit.com/r/SBCGaming/
 
-##Discord<br>
+## Discord<br>
 https://discord.gg/pZnwySh
+
 
