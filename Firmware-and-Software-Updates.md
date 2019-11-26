@@ -2,10 +2,7 @@ See [this video by Taki](https://www.youtube.com/watch?v=T0KrEOCp8gE) for a visu
 
 There are two methods for installing custom firmware, the flash method and the OPK method. The OPK method avoids having to open the device, but it's wise to replace the (rather cheap and unreliable) SD card that comes with the device, so the first update should use the flash method. 
 
-The latest flash-firmware release (installed by opening the device up) is 1.7.1 dated 11-17-2019. 1.5 is also available, dated 10-23-2019, as numeruous users are still reporting slowdowns with 1.7.1.
-
-## RG-350 v1.7.1_BASE 11-17-2019 Firmware (TESTING RELEASE)
-### [Download Here](https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/RG-350_BASE_v1.7_171119.7z)
+The latest flash-firmware release (installed by opening the device up) is 1.5.
 
 ## RG-350 v1.5_BASE 10-23-2019 Firmware (STABLE RELEASE)
 ### [Download Here](https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/RG-350_BASE_v1.5_231019.img.7z)
@@ -15,25 +12,16 @@ The latest flash-firmware release (installed by opening the device up) is 1.7.1 
 
 1. Remove the internal sd card make sure you completely wipe it inc all the partitions 
 2. Flash using your fav app system32 or etcher 
-3. (1.5 only) Then finally extend the ext4 partition with diskgenius or any other partition tool and your be good to go.
-4. The 1.7 firmware automatically extends the partition on first boot. 
+3. Then finally extend the ext4 partition with diskgenius or any other partition tool and your be good to go.
 
 ### See Changelogs below:
-[1.7 BASE Changelog](https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/changelogv1.7_BASE.txt)<br>
 [1.5 BASE Changelog](https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/changelogv1.5_BASE.txt)<br>
 
 
-The latest OPK release is 1.5.1  dated 10-27-2019. There is no 1.7.1 version as of yet, due to errors with the resize operation. A testing 1.7.x build is available, but it is not considered stable. 
+The latest OPK release is 1.5.1  dated 10-27-2019. 
 
 ## RG-350 Update (1.5.1) 10-27-2019-2  (STABLE RELEASE)
 [Download Here](https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/OPK%20Updates/rg350-update-2019-10-27-2.opk)
-
-## RG-350 Update (1.7.1) (TESTING RELEASE)
-https://drive.google.com/open?id=1D7E99-VXF2cEjzb3iq_duzpR0kmKQQT0
-
-### Notes for testing build:
-* Must press reset button after error at the end
-* Don't flash over latest (1.7.1) build
 
 # Installation
 1. Copy the OPK to the "apps" directory in the root of your SD card. If the folder does not exist, create it.
