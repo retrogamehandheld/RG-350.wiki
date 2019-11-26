@@ -1,4 +1,4 @@
-# Note: This Wiki is specific to the RG-350 hardware. For general OpenDingux related things, please visit https://github.com/retrogamehandheld/OpenDingux
+#### Note: This Wiki is specific to the RG-350 hardware. For general OpenDingux related things, please visit https://github.com/retrogamehandheld/OpenDingux
 
 # **Anbernic RG-350**<br>
 ![](https://p.globalsources.com/IMAGES/PDT/B0968061927/3.5-IPS-screen-game-console.jpg)
@@ -11,7 +11,7 @@
 **External SD card** : Support up to 128GB<br>
 **Battery** : Li-polymer 2500mAh battery<br>
 **Charging Port** : USB-C<br>
-**OS**: OpenDingux
+**OS**: [OpenDingux](https://github.com/retrogamehandheld/OpenDingux/wiki)
 
 
 
