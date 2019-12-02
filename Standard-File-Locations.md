@@ -1,1 +1,1 @@
-https://github.com/retrogamehandheld/OpenDingux/wiki/Standard-file-locations
+Moved to https://github.com/retrogamehandheld/OpenDingux/wiki/Standard-file-locations
