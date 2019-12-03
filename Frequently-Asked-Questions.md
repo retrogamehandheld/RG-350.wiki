@@ -2,10 +2,12 @@
 The RG-350 has two clickable analog sticks, but has the D-pad placed in a lower position than the PocketGo2, which is less comfortable for some. The PocketGo2 device only has one analog control, and it's a non-clickable slider rather than a stick, but that makes for a thinner, more pocketable profile. It also provides access to the "internal" SD card without disassembly. All of these items are matters of opinion rather than clear advantages. 
 
 **How do I report issues?**<br>
-Hardware issues would be the responsibility of Anbernic, though a lot of help is available in the Retro Game Handhelds Discord's various RG-350 channels.  Software for the OpenDingux operating systemn and its applications are supported by dozens of individual developers working in a volunteer capacity, each with their own development resources, websites, and GitHubs, but the Retro Game Handhelds Discord has set up a central issue-reporting Github for convenience's sake: https://github.com/retrogamehandheld/RG-350/issues
+Hardware issues would be the responsibility of Anbernic, though a lot of help is available in the Retro Game Handhelds Discord's various RG-350 channels.  Software for the OpenDingux operating systemn and its applications are supported by dozens of individual developers working in a volunteer capacity, each with their own development resources, websites, and GitHubs.
 
 **My SD card doesnt work!**<br>
-Most MicroSD cards are formatted as exFAT by default, but OpenDingux on the RG-350 only supports the FAT32 and EXT file systems. A Windows utility for formatting an SD card as FAT32 can be found here: http://www.ridgecrop.demon.co.uk/guiformat.htm
+MicroSD cards greater than 32 GB come formatted with the exFAT file system, which is only supported on firmware versions 1.7.5 and later.  If using earlier firmware you must reformat your card as FAT32 before use. A Windows utility for formatting an SD card as FAT32 can be found here: http://www.ridgecrop.demon.co.uk/guiformat.htm<br>
+
+Please note that while ext2 and ext3 are technically functional as SD card filesystems, they are not recommended in most cases due to the relatively high number of I/O operations on the filesystem, which signficiantly shortens the life of the SD card. 
 
 **Can I install IPKs on my RG-350?**<br>
 No. An IPK is a package format used by the RetroFW operating system, which is used on other devices such as the LDK and RG-300. The RG-350's OpenDingux operating system doesn't know what to do with IPK files, and instead uses the OPK package format for software. 
