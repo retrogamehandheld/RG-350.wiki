@@ -4,6 +4,8 @@ Start here: https://github.com/retrogamehandheld/OpenDingux
 **What's the difference between this and the PocketGo2?**<br>
 The RG-350 has two clickable analog sticks, but has the D-pad placed in a lower position than the PocketGo2, which is less comfortable for some. The PocketGo2 device only has one analog control, and it's a non-clickable slider rather than a stick, but that makes for a thinner, more pocketable profile. It also provides access to the "internal" SD card without disassembly. All of these items are matters of opinion rather than clear advantages. 
 
+Probably the bottom line is that for analog gaming, the RG-350 may be better, and for D-Pad gaming the PocketGo may be better. 
+
 **How do I report issues?**<br>
 Hardware issues would be the responsibility of Anbernic, though a lot of help is available in the Retro Game Handhelds Discord's various RG-350 channels.  Software for the OpenDingux operating systemn and its applications are supported by dozens of individual developers working in a volunteer capacity, each with their own development resources, websites, and GitHubs.
 
