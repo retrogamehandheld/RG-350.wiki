@@ -10,7 +10,9 @@ Probably the bottom line is that for analog gaming, the RG-350 may be better, an
 Hardware issues would be the responsibility of Anbernic, though a lot of help is available in the Retro Game Handhelds Discord's various RG-350 channels.  Software for the OpenDingux operating systemn and its applications are supported by dozens of individual developers working in a volunteer capacity, each with their own development resources, websites, and GitHubs.
 
 **My SD card doesnt work!**<br>
-MicroSD cards greater than 32 GB come formatted with the exFAT file system, which is only supported on firmware versions 1.7.5 and later.  If using earlier firmware you must reformat your card as FAT32 before use. A Windows utility for formatting an SD card as FAT32 can be found here: http://www.ridgecrop.demon.co.uk/guiformat.htm<br>
+MicroSD cards greater than 32 GB come formatted with the exFAT file system, you must reformat your card as FAT32 before use. A Windows utility for formatting an SD card as FAT32 can be found here: http://www.ridgecrop.demon.co.uk/guiformat.htm<br>
+
+exFAT support is planned for a future firmware release.
 
 Please note that while ext2 and ext3 are technically functional as SD card filesystems, they are not recommended in most cases due to the relatively high number of I/O operations on the filesystem, which signficiantly shortens the life of the SD card. 
 
