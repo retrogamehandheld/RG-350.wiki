@@ -7,7 +7,7 @@ The latest OPK release is 1.5.1  dated 10-27-2019.
 
 # Installation
 1. Copy the OPK to the "apps" directory in the root of your SD card. If the folder does not exist, create it.
-2. After inserting the card into your device and starting, an "OS Update" Icon will appear on youe Applications Tab. Open it.
+2. After inserting the card into your device and starting, an "OS Update" Icon will appear on your Applications Tab. Open it.
 3. Use the "Start" button to select "Ok" as needed to proceed with the update.
 4. System will reboot. After this point the updater OPK can be deleted. 
 
