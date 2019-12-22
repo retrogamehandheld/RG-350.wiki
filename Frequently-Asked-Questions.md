@@ -1,3 +1,8 @@
+**What do I do if my device starts boot-looping?**<br>
+If you have configured USB network access and it's working then you can log into the device via SSH or FTP and make modifications to get it to boot again. In order to do this, you need to open the Network app in the Settings tab, note the IP address if listed (it defaults to 10.1.1.2), and set this to "Allow logon without password" (it's fine, there's no WiFi).
+
+If you haven't doine this ahead of time, you're SOL, and will likely have to re-flash.
+
 **Where can I find (software)?**<br>
 Start here: https://github.com/retrogamehandheld/OpenDingux
 
