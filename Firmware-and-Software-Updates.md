@@ -25,24 +25,3 @@ The latest flash-firmware release (installed by opening the device up) is 1.5.
 
 ### See Changelogs below:
 [1.5 BASE Changelog](https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/changelogv1.5_BASE.txt)<br>
-
-## Reference Key for [Bitgala](https://rs97.bitgala.xyz/RG-350/localpack/) repository
-* apps= aplications copy to /media/data/apps
-* emulators= tested emulators copy to  /media/data/apps
-* games= games that require no additional data copy to /media/data/apps
-* ports= ports that require additional data in folders copy to /media/data/apps
-
-
-## Required data files and locations for ports see below (note locations local or .local)
-
-* bermudasyndrome.opk copy data to (local/home/.bermudasyndrome)
-* cannonball.opk copy files to (local/home/.cannonball/roms)
-* devilutionx-rg350.opk copy diabdat.mpq to (.local/share/diasurgical/devilution/diabdat.mpq)
-* ecwolf.opk copy data file to (local/home/.ecwolf)
-* eduke32.opk copy duke3d.grp to local/home/.eduke32
-* hexen2.opk copy data1 to (local/home/.hexen2/data1)
-* Quake-1.0-GCWZero-gles1.opk copy id1 to (.local/home/data/Quake/id1)
-* REminiscence.opk copy data to (local/home/.REminiscence/data)
-* shadow-warior.opk copy sw.grp to (local/home/.jfsw)
-* Quake 3 Arena.opk pak files for Quake3 live under /usr/local/home/.q3a/baseq3/
-* SDL Quake 2.opk **IF YOU HAVE PLAYED QUAKE2 BEFORE YOU NEED TO DELETE** .quake2/baseq2/config.cfg To add the full version Quake2-1.1-GCWZero-gles1.opk copy baseq2 to (.local/home/data/Quake2/baseq2) MUST BE LOWER CASE
