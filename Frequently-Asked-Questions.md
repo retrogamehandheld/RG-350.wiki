@@ -1,3 +1,6 @@
+**Where are my configs and saves located? Everything is read only!**<br>
+Only the /media folder is writable, to keep the system stable. Configuration and save files are located in /media/home/.
+
 **What do I do if my device starts boot-looping?**<br>
 If you have configured USB network access and it's working then you can log into the device via SSH or FTP and make modifications to get it to boot again. In order to do this, you need to open the Network app in the Settings tab, note the IP address if listed (it defaults to 10.1.1.2), and set this to "Allow logon without password" (it's fine, there's no WiFi).
 
