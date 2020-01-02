@@ -1,3 +1,11 @@
+**Can I buy a new shell?**<br>
+There is an aluminium shell available, along with slider sticks, on the website TaoBao.com. Unfortunately, they are only for sale within China, so to buy them and have them exported, you have to do the following:
+
+1. Go to http://www.superbuy.com
+2. Plug in this URL: https://h5.m.taobao.com/awp/core/detail.htm?id=606684517526&abtest=7&rn=96c50f05ead65e99aff2b9dd732b3792&sid=1e75be1fdf81f65923b848054a31fbb1
+3. Select the option you wish (1. Shell only, 2. Sell and 1 slider kit, 3. Shell and 2 slider kits). Do NOT select 4, which is shell, 2 slider kits, and assembly, since that is not workable outside of China). 
+4. Proceed with the purchase. 
+
 **Where are my configs and saves located? Everything is read only!**<br>
 Only the /media folder is writable, to keep the system stable. Configuration and save files are located in /media/home/, in subfolders starting with a period, which typically indicates a hidden folder. 
 
