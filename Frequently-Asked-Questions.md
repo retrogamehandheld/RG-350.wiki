@@ -1,8 +1,7 @@
 **Can I buy a new shell?**<br>
 There is an aluminium shell available, along with slider sticks, on the website TaoBao.com. Unfortunately, they are only for sale within China, so to buy them and have them exported, you have to do the following:
 
-1. Go to http://www.superbuy.com
-2. Plug in this URL: https://h5.m.taobao.com/awp/core/detail.htm?id=606684517526&abtest=7&rn=96c50f05ead65e99aff2b9dd732b3792&sid=1e75be1fdf81f65923b848054a31fbb1
+1. Use [this link to Superbuy](https://www.superbuy.com/en/page/buy?nTag=Home-search&from=search-input&url=https%3A%2F%2Fh5.m.taobao.com%2Fawp%2Fcore%2Fdetail.htm%3Fid%3D606684517526%26abtest%3D7%26rn%3D96c50f05ead65e99aff2b9dd732b3792%26sid%3D1e75be1fdf81f65923b848054a31fbb1) to access the TaoBao listing
 3. Select the option you wish (1. Shell only, 2. Sell and 1 slider kit, 3. Shell and 2 slider kits). Do NOT select 4, which is shell, 2 slider kits, and assembly, since that is not workable outside of China). 
 4. Proceed with the purchase. 
 
