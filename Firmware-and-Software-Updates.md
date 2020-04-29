@@ -1,6 +1,6 @@
 There are two methods for installing custom firmware, the flash method and the OPK method. The OPK method avoids having to open the device, but it's wise to replace the (rather cheap and unreliable) SD card that comes with the device, so the first update should use the flash method. 
 
-The latest OPK release is 1.5.1  dated 10-27-2019. 
+The latest OPK release is 1.5.1  dated 10-27-2019. This firmware is also compatible with the latest PocketGo2 (the one without the Menu button) and the metal RG-350m. 
 
 ## RG-350 Update (1.5.1) 10-27-2019-2  (STABLE RELEASE)
 [Download Here](https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/OPK%20Updates/rg350-update-2019-10-27-2.opk)
