@@ -1,5 +1,5 @@
 ## RG-350 Firmware with HDMI (STABLE RELEASE)
-### [Download Here](https://rs97.bitgala.xyz/RG350M/Stock%20Firmware/sd_image.7z)
+### [Download Here](https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/RG-350_BASE_v1.5_231019.img.7z)
 
 ## Installation 
 **PLEASE MAKE A BACKUP FIRST BEFORE YOU FLASH THIS**
