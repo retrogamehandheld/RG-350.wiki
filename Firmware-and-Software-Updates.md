@@ -1,17 +1,20 @@
 ***
 **`SOME OTHER DEVICES WORK WITH THE ALTERNATIVE FIRMWARE! READ BELOW!`**
 ***
-# RG-350 Firmware with HDMI (STABLE RELEASE)
+# RG-350 Firmware (STABLE RELEASE)
 `23-Oct-2019`
 >This firmware is close to the stock firmware with various fixes and improvements.
-### ---[ [Download Here](https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/RG-350_BASE_v1.5_231019.img.7z) ]---
+### ---[ [Download Here](https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/RG-350_BASE_v1.5_231019.img.7z) ]---[ [Update file with HDMI](https://drive.google.com/file/d/1Y1gCNGiedtYBP7lnGW7kd9S_5fYQwfaL/view) ]---
 
 ## Installation instructions
 **PLEASE MAKE A BACKUP BEFORE YOU FLASH THIS**
 
 1. Remove the internal sd card make sure you completely wipe it inc all the partitions 
 2. Flash using Balena Etcher
-3. Then finally extend the ext4 partition with diskgenius or any other partition tool and your be good to go.
+3. Extend the ext4 partition with diskgenius or any other partition tool and your be good to go.
+4. Download the update opk file.
+5. Put them in a folder called apps on your external SD card.
+6. Launch your device, go over to apps and open the updater. Follow the instructions and you're done.
 
 ***
 
@@ -40,3 +43,5 @@ Supported devices | ⠀
 ⠀|Anbernic RG-350P (2020)
 ⠀|Anbernic RG-280M (2020)
 ⠀|PocketGo2 V2 Metal (2020)
+
+The RG-350M needs its own firmware because the screen is a different size. [See this image](https://media.discordapp.net/attachments/639836979579846658/735515692757155870/IMG_20200720_135107_670.jpg)
