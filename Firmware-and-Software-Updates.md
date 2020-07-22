@@ -1,3 +1,6 @@
+***
+**`SOME OTHER DEVICES WORK WITH THE ALTERNATIVE FIRMWARE! READ BELOW!`**
+***
 # RG-350 Firmware with HDMI (STABLE RELEASE)
 `23-Oct-2019`
 >This firmware is close to the stock firmware with various fixes and improvements.
@@ -24,3 +27,16 @@
 * Get the sd_image.bin **IF** you want to do a complete clean install.
 
 _This is also stated in the installation instructions._
+
+***
+
+The RG-350 Alternative Firmware (RG350-ROGUE) works with more devices.
+This is not officially supported or stated but this info has come from `@jutleys#5021`
+If any device isn't working, don't worry as you can always try other firmware.
+
+Supported devices | ⠀
+------------ | -------------
+⠀|Anbernic RG-350 (Sept 2019)
+⠀|Anbernic RG-350P (2020)
+⠀|Anbernic RG-280M (2020)
+⠀|PocketGo2 V2 Metal (2020)
