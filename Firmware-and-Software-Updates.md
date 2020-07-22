@@ -1,10 +1,24 @@
-## RG-350 Firmware with HDMI (STABLE RELEASE)
-### [Download Here](https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/RG-350_BASE_v1.5_231019.img.7z)
+# RG-350 Firmware with HDMI (STABLE RELEASE) `23-Oct-2019`
+>This firmware is close to the stock firmware with various fixes and improvements.
+### ---[ [Download Here](https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/RG-350_BASE_v1.5_231019.img.7z) ]---
 
-## Installation 
-**PLEASE MAKE A BACKUP FIRST BEFORE YOU FLASH THIS**
+## Installation instructions
+**PLEASE MAKE A BACKUP BEFORE YOU FLASH THIS**
 
 1. Remove the internal sd card make sure you completely wipe it inc all the partitions 
 2. Flash using Balena Etcher
 3. Then finally extend the ext4 partition with diskgenius or any other partition tool and your be good to go.
 
+***
+
+# RG-350 Alternative Firmware (RG350-ROGUE) `1-July-2020`
+>This firmware aims to improve the user experience and includes support for a USB WiFi dongle, has a app store and includes an updater. _(Requires WiFi)_
+>It gets reasonably frequent updates. _(About once every few months)_
+### ---[ [Github Page](https://github.com/Ninoh-FOX/RG350-ROGUE-CFW) ]---[ [Download](https://github.com/Ninoh-FOX/RG350-ROGUE-CFW/releases) ]---[ [Installation instructions](https://github.com/Ninoh-FOX/RG350-ROGUE-CFW#instructions) ]---
+
+**For downloading:** Make sure you're getting the RG350 Firmware and not the firmware for the RG350M, then click on assets and...
+* Get the flasher **IF** this is your first time installing this firmware 
+* Get the updater **IF** you're updating your firmware
+* Get the sd_image.bin **IF** you want to do a complete clean install.
+
+_This is also stated in the installation instructions._
