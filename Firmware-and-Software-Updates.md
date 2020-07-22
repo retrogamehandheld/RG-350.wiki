@@ -1,4 +1,5 @@
-# RG-350 Firmware with HDMI (STABLE RELEASE) `23-Oct-2019`
+# RG-350 Firmware with HDMI (STABLE RELEASE)
+`23-Oct-2019`
 >This firmware is close to the stock firmware with various fixes and improvements.
 ### ---[ [Download Here](https://rs97.bitgala.xyz/RG-350/Latest%20Firmware/RG-350_BASE_v1.5_231019.img.7z) ]---
 
@@ -11,7 +12,8 @@
 
 ***
 
-# RG-350 Alternative Firmware (RG350-ROGUE) `1-July-2020`
+# RG-350 Alternative Firmware (RG350-ROGUE)
+`1-July-2020`
 >This firmware aims to improve the user experience and includes support for a USB WiFi dongle, has a app store and includes an updater. _(Requires WiFi)_
 >It gets reasonably frequent updates. _(About once every few months)_
 ### ---[ [Github Page](https://github.com/Ninoh-FOX/RG350-ROGUE-CFW) ]---[ [Download](https://github.com/Ninoh-FOX/RG350-ROGUE-CFW/releases) ]---[ [Installation instructions](https://github.com/Ninoh-FOX/RG350-ROGUE-CFW#instructions) ]---
