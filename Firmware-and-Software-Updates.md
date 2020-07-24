@@ -41,7 +41,6 @@ Supported devices | ⠀
 ------------ | -------------
 ⠀|Anbernic RG-350 (Sept 2019)
 ⠀|Anbernic RG-350P (2020)
-⠀|Anbernic RG-280M (2020)
 ⠀|PocketGo2 V2 (2020)
 
 The RG-350M needs its own firmware because the screen is a different size. [See this image](https://media.discordapp.net/attachments/639836979579846658/735515692757155870/IMG_20200720_135107_670.jpg)
